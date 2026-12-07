@@ -1,0 +1,66 @@
+{
+  "experiment": "08_primitive_pocs",
+  "core": 2,
+  "bits": 64,
+  "calibration": {
+    "core": 2,
+    "l1_hit": 63,
+    "dram_miss": 371,
+    "threshold": 165
+  },
+  "flush_reload_baseline": {
+    "bits": 64,
+    "sel0_hits": {
+      "hits": 32,
+      "total": 32
+    },
+    "sel1_hits": {
+      "hits": 32,
+      "total": 32
+    },
+    "accuracy": 50.0
+  },
+  "branch_pagesweep": {
+    "found_off": 1975,
+    "offsets_tested": 2030,
+    "elapsed_ms": 30.51
+  },
+  "invalidate_probe": {
+    "if_else_branch": {
+      "bits": 64,
+      "correct": 64,
+      "accuracy": 100.0,
+      "sel0_med": 64,
+      "sel0_hits": {
+        "hits": 32,
+        "total": 32
+      },
+      "sel1_med": 381,
+      "sel1_hits": {
+        "hits": 0,
+        "total": 32
+      }
+    },
+    "branchless_cmov": {
+      "bits": 64,
+      "correct": 32,
+      "accuracy": 50.0,
+      "sel0_med": 381,
+      "sel0_hits": {
+        "hits": 0,
+        "total": 32
+      },
+      "sel1_med": 369,
+      "sel1_hits": {
+        "hits": 0,
+        "total": 32
+      }
+    }
+  },
+  "checks": {
+    "flush_reload_oblivious_50pct": true,
+    "compiled_if_branch_ge_90pct": true,
+    "branchless_cmov_mitigates_to_50pct": true
+  },
+  "passed": true
+}

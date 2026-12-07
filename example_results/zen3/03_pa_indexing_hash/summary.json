@@ -1,0 +1,146 @@
+{
+  "experiment": "03_pa_indexing_hash",
+  "core": 8,
+  "privileged_pagemap": true,
+  "va_vs_pa": {
+    "pre_cow_same_va_same_pa": {
+      "hits": 27,
+      "trials": 30,
+      "parent_va": 140316180791552,
+      "child_va": 140316180791552,
+      "parent_pa": 5400146176,
+      "child_pa": 5400146176
+    },
+    "post_cow_same_va_diff_pa": {
+      "hits": 0,
+      "trials": 30,
+      "parent_va": 140316180791552,
+      "child_va": 140316180791552,
+      "parent_pa": 5399978240,
+      "child_pa": 5398900992
+    },
+    "alias_diff_va_same_pa": {
+      "hits": 29,
+      "trials": 30,
+      "parent_va": 140316180791552,
+      "child_va": 140316180787456,
+      "parent_pa": 5399974144,
+      "child_pa": 5399974144
+    }
+  },
+  "step1_hits": [
+    {
+      "offset": 257,
+      "confirm_hits": 10,
+      "confirm_reps": 10,
+      "pa1": 5441331456,
+      "pa2": 5441335553,
+      "h1": 1286,
+      "h2": 1286,
+      "hash_match": 1
+    }
+  ],
+  "step1_summary": {
+    "inplace_hits": 10,
+    "inplace_reps": 10,
+    "collisions_found": 1,
+    "found_offset": 257,
+    "predicted_offset": 257,
+    "exact_match": 1
+  },
+  "step2_bits": [
+    {
+      "pa_bit": 12,
+      "expected_off": 257,
+      "found_off": 257,
+      "observed_xor": 1,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 13,
+      "expected_off": 258,
+      "found_off": 258,
+      "observed_xor": 2,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 14,
+      "expected_off": 260,
+      "found_off": 260,
+      "observed_xor": 4,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 15,
+      "expected_off": 264,
+      "found_off": 264,
+      "observed_xor": 8,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 16,
+      "expected_off": 272,
+      "found_off": 272,
+      "observed_xor": 16,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 17,
+      "expected_off": 288,
+      "found_off": 288,
+      "observed_xor": 32,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 18,
+      "expected_off": 320,
+      "found_off": 320,
+      "observed_xor": 64,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 19,
+      "expected_off": 384,
+      "found_off": 384,
+      "observed_xor": 128,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    },
+    {
+      "pa_bit": 20,
+      "expected_off": 0,
+      "found_off": 0,
+      "observed_xor": 256,
+      "collisions": 1,
+      "matched": 1,
+      "base_pa": 211812608
+    }
+  ],
+  "step2_summary": {
+    "status": "ok",
+    "bits_tested": 9,
+    "bits_matched": 9
+  },
+  "validate_summary": {
+    "status": "ok",
+    "pairs": 1000,
+    "match_hits": 1000,
+    "control_hits": 0
+  },
+  "passed": true
+}

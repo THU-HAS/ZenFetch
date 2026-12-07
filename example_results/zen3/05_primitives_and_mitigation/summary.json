@@ -1,0 +1,181 @@
+{
+  "experiment": "05_primitives_and_mitigation",
+  "core": 8,
+  "pagesweep": {
+    "calibration": {
+      "core": 8,
+      "l1_hit": 75,
+      "dram_miss": 245,
+      "threshold": 135
+    },
+    "trials": [
+      {
+        "trial": 0,
+        "found_off": 3117,
+        "confirm_hits": 10,
+        "confirm_reps": 10,
+        "offsets_tested": 1804,
+        "elapsed_ms": 31.16,
+        "pred_off": null,
+        "hash_verified": -1
+      },
+      {
+        "trial": 1,
+        "found_off": 3085,
+        "confirm_hits": 10,
+        "confirm_reps": 10,
+        "offsets_tested": 1796,
+        "elapsed_ms": 30.23,
+        "pred_off": null,
+        "hash_verified": -1
+      },
+      {
+        "trial": 2,
+        "found_off": 3181,
+        "confirm_hits": 10,
+        "confirm_reps": 10,
+        "offsets_tested": 1820,
+        "elapsed_ms": 30.63,
+        "pred_off": null,
+        "hash_verified": -1
+      }
+    ],
+    "summary": {
+      "trials": 3,
+      "success": 3,
+      "avg_elapsed_ms": 30.68
+    }
+  },
+  "cross_process_invalidate_probe": {
+    "calibration": {
+      "core": 8,
+      "l1_hit": 75,
+      "dram_miss": 648,
+      "threshold": 266
+    },
+    "blind_collision": {
+      "found_off": 523,
+      "offsets_tested": 834,
+      "elapsed_ms": 42.41
+    },
+    "alternating_trace": {
+      "steps": 32,
+      "correct": 32,
+      "accuracy": 100.0
+    },
+    "sanitizer_eval": [
+      {
+        "k": 0,
+        "bits": 100,
+        "correct": 100,
+        "accuracy": 100.0,
+        "bit0_med": 75,
+        "bit0_hits": {
+          "hits": 50,
+          "total": 50
+        },
+        "bit1_med": 502,
+        "bit1_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "san_med_cycles": 0
+      },
+      {
+        "k": 1,
+        "bits": 100,
+        "correct": 100,
+        "accuracy": 100.0,
+        "bit0_med": 76,
+        "bit0_hits": {
+          "hits": 50,
+          "total": 50
+        },
+        "bit1_med": 503,
+        "bit1_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "san_med_cycles": 546
+      },
+      {
+        "k": 2,
+        "bits": 100,
+        "correct": 100,
+        "accuracy": 100.0,
+        "bit0_med": 75,
+        "bit0_hits": {
+          "hits": 50,
+          "total": 50
+        },
+        "bit1_med": 503,
+        "bit1_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "san_med_cycles": 1051
+      },
+      {
+        "k": 3,
+        "bits": 100,
+        "correct": 50,
+        "accuracy": 50.0,
+        "bit0_med": 504,
+        "bit0_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "bit1_med": 503,
+        "bit1_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "san_med_cycles": 1552
+      },
+      {
+        "k": 4,
+        "bits": 100,
+        "correct": 50,
+        "accuracy": 50.0,
+        "bit0_med": 503,
+        "bit0_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "bit1_med": 503,
+        "bit1_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "san_med_cycles": 2055
+      },
+      {
+        "k": 96,
+        "bits": 100,
+        "correct": 50,
+        "accuracy": 50.0,
+        "bit0_med": 511,
+        "bit0_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "bit1_med": 509,
+        "bit1_hits": {
+          "hits": 0,
+          "total": 50
+        },
+        "san_med_cycles": 55917
+      }
+    ]
+  },
+  "checks": {
+    "pagesweep_all_trials_found": true,
+    "alternating_trace_ge_85pct": true,
+    "cross_process_k0_ge_90pct": true,
+    "sanitizer_k1_k2_remain_ge_75pct": true,
+    "sanitizer_k3_isolates_to_50pct": true,
+    "sanitizer_k4_isolates_to_50pct": true,
+    "sanitizer_k96_blind_allsets_isolates_to_50pct": true
+  },
+  "passed": true
+}

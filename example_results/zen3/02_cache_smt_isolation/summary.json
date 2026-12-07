@@ -1,0 +1,76 @@
+{
+  "experiment": "02_cache_smt_isolation",
+  "topology": {
+    "main_core": 8,
+    "smt_core": 40,
+    "other_core": 9
+  },
+  "calibration": {
+    "main_core": 8,
+    "smt_core": 40,
+    "other_core": 9,
+    "l1_hit": 66,
+    "dram_miss": 235,
+    "threshold": 126
+  },
+  "latency_histograms": {
+    "L1_Hit": {
+      "p10": 65,
+      "median": 65,
+      "p90": 65
+    },
+    "L2_Hit": {
+      "p10": 73,
+      "median": 73,
+      "p90": 74
+    },
+    "Helper_SMT1": {
+      "p10": 81,
+      "median": 82,
+      "p90": 83
+    },
+    "L3_OtherCore": {
+      "p10": 153,
+      "median": 153,
+      "p90": 154
+    },
+    "DRAM_Flushed": {
+      "p10": 523,
+      "median": 527,
+      "p90": 580
+    }
+  },
+  "trigger_by_residency": {
+    "L1_Hit": {
+      "hits": 0,
+      "trials": 25,
+      "median_probe": 368
+    },
+    "L2_Hit": {
+      "hits": 25,
+      "trials": 25,
+      "median_probe": 65
+    },
+    "Helper_SMT1": {
+      "hits": 25,
+      "trials": 25,
+      "median_probe": 66
+    },
+    "L3_OtherCore": {
+      "hits": 25,
+      "trials": 25,
+      "median_probe": 66
+    },
+    "DRAM_Flushed": {
+      "hits": 25,
+      "trials": 25,
+      "median_probe": 66
+    }
+  },
+  "smt_prefetcher_isolation": {
+    "same_smt_hits": 23,
+    "cross_smt_hits": 0,
+    "trials": 25
+  },
+  "passed": true
+}

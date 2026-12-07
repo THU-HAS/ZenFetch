@@ -1,0 +1,165 @@
+{
+  "experiment": "07_control_flow_and_trace_bench",
+  "core": 8,
+  "calibration": {
+    "core": 8,
+    "l1_hit": 75,
+    "dram_miss": 294,
+    "threshold": 148
+  },
+  "blind_collision": {
+    "found_off": 2343
+  },
+  "part_a_rejection_loop": {
+    "unmitigated_k0": {
+      "san_k": 0,
+      "iters": 400,
+      "tp": 88,
+      "fp": 3,
+      "tn": 309,
+      "fn": 0,
+      "precision": 96.7,
+      "recall": 100.0,
+      "accuracy": 99.25,
+      "balanced_accuracy": 99.52,
+      "roc_auc": 0.9913
+    },
+    "sanitized_k3": {
+      "san_k": 3,
+      "iters": 400,
+      "tp": 108,
+      "fp": 292,
+      "tn": 0,
+      "fn": 0,
+      "precision": 27.0,
+      "recall": 100.0,
+      "accuracy": 27.0,
+      "balanced_accuracy": 50.0,
+      "roc_auc": 0.4476
+    }
+  },
+  "part_b_workload_classification": {
+    "classes": [
+      "W0_Periodic",
+      "W1_FrontBlk",
+      "W2_BackBlk",
+      "W3_TwinBurst",
+      "W4_Center",
+      "W5_3Pulse"
+    ],
+    "total_traces": 120,
+    "unmitigated_k0": {
+      "cv5_accuracy_pct": 100.0,
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    "sanitized_k3": {
+      "cv5_accuracy_pct": 16.67,
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "checks": {
+    "rejection_loop_unmitigated_separable": true,
+    "rejection_loop_sanitized_collapsed": true,
+    "workload_fp_unmitigated_ge_90pct": true,
+    "workload_fp_sanitized_near_chance": true
+  },
+  "passed": true
+}

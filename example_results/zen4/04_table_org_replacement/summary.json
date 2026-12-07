@@ -1,0 +1,344 @@
+{
+  "experiment": "04_table_org_replacement",
+  "core": 2,
+  "trials": 25,
+  "calibration": {
+    "core": 2,
+    "l1_hit": 72,
+    "dram_miss": 416,
+    "threshold": 186
+  },
+  "ways": 3,
+  "num_sets": 32,
+  "total_entries": 96,
+  "set_index_bits": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tag_bits": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "replacement_policy": "LRU",
+  "panels": {
+    "capacity_3": {
+      "load0": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load1": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load2": {
+        "hits": 25,
+        "trials": 25
+      },
+      "load3": {
+        "hits": 25,
+        "trials": 25
+      },
+      "load4": {
+        "hits": 25,
+        "trials": 25
+      }
+    },
+    "evict_1": {
+      "load0": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load1": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load2": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load3": {
+        "hits": 25,
+        "trials": 25
+      },
+      "load4": {
+        "hits": 25,
+        "trials": 25
+      }
+    },
+    "touch_load2": {
+      "load0": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load1": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load2": {
+        "hits": 25,
+        "trials": 25
+      },
+      "load3": {
+        "hits": 0,
+        "trials": 25
+      },
+      "load4": {
+        "hits": 25,
+        "trials": 25
+      }
+    }
+  },
+  "c1_check": {
+    "load0_lru": {
+      "hits": 23,
+      "trials": 25
+    },
+    "load1_mid": {
+      "hits": 25,
+      "trials": 25
+    },
+    "load2_mru_hist": {
+      "hits": 25,
+      "trials": 25
+    },
+    "policy": "c1_suppress_alloc"
+  },
+  "c2_invalidation": {
+    "observed_tolerance_bytes": 3,
+    "by_delta": [
+      {
+        "delta": 0,
+        "immediate_trigger": {
+          "hits": 25,
+          "trials": 25
+        },
+        "post_deviation_trigger": null
+      },
+      {
+        "delta": 1,
+        "immediate_trigger": {
+          "hits": 25,
+          "trials": 25
+        },
+        "post_deviation_trigger": null
+      },
+      {
+        "delta": 2,
+        "immediate_trigger": {
+          "hits": 25,
+          "trials": 25
+        },
+        "post_deviation_trigger": null
+      },
+      {
+        "delta": 3,
+        "immediate_trigger": {
+          "hits": 25,
+          "trials": 25
+        },
+        "post_deviation_trigger": null
+      },
+      {
+        "delta": 4,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 5,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 6,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 7,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 8,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 16,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 32,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 64,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 512,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      },
+      {
+        "delta": 2048,
+        "immediate_trigger": {
+          "hits": 0,
+          "trials": 25
+        },
+        "post_deviation_trigger": {
+          "hits": 0,
+          "trials": 25
+        }
+      }
+    ]
+  },
+  "set_geometry_probe": [
+    {
+      "bit": 0,
+      "survived": 10,
+      "reps": 10,
+      "role": "set_index"
+    },
+    {
+      "bit": 1,
+      "survived": 10,
+      "reps": 10,
+      "role": "set_index"
+    },
+    {
+      "bit": 2,
+      "survived": 10,
+      "reps": 10,
+      "role": "set_index"
+    },
+    {
+      "bit": 3,
+      "survived": 10,
+      "reps": 10,
+      "role": "set_index"
+    },
+    {
+      "bit": 4,
+      "survived": 10,
+      "reps": 10,
+      "role": "set_index"
+    },
+    {
+      "bit": 5,
+      "survived": 0,
+      "reps": 10,
+      "role": "tag"
+    },
+    {
+      "bit": 6,
+      "survived": 0,
+      "reps": 10,
+      "role": "tag"
+    },
+    {
+      "bit": 7,
+      "survived": 1,
+      "reps": 10,
+      "role": "tag"
+    },
+    {
+      "bit": 8,
+      "survived": 0,
+      "reps": 10,
+      "role": "tag"
+    },
+    {
+      "bit": 9,
+      "survived": 0,
+      "reps": 10,
+      "role": "tag"
+    },
+    {
+      "bit": 10,
+      "survived": 0,
+      "reps": 10,
+      "role": "tag"
+    },
+    {
+      "bit": 11,
+      "survived": 0,
+      "reps": 10,
+      "role": "tag"
+    }
+  ],
+  "checks": {
+    "capacity_3": true,
+    "evict_1_lru": true,
+    "touch_load2_lru_promotion": true,
+    "c1_history_check_classified": true,
+    "c2_mismatch_invalidation": true,
+    "set_geometry_32x3": true
+  },
+  "passed": true
+}

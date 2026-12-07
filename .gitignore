@@ -1,0 +1,14 @@
+__*__
+.venv
+.vscode
+
+materials
+third_party
+
+# Transient experiment outputs (reference results live in example_results/)
+/results/
+0*/results/
+
+# Compiled binaries and build artifacts (each module builds into <module>/build/)
+build/
+0*/build/

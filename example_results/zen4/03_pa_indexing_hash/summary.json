@@ -1,0 +1,64 @@
+{
+  "experiment": "03_pa_indexing_hash",
+  "core": 2,
+  "privileged_pagemap": false,
+  "va_vs_pa": {
+    "pre_cow_same_va_same_pa": {
+      "hits": 25,
+      "trials": 30,
+      "parent_va": 139674481656073,
+      "child_va": 139674481656073,
+      "parent_pa": 0,
+      "child_pa": 0
+    },
+    "post_cow_same_va_diff_pa": {
+      "hits": 0,
+      "trials": 30,
+      "parent_va": 139674481656064,
+      "child_va": 139674481656064,
+      "parent_pa": 0,
+      "child_pa": 0
+    },
+    "alias_diff_va_same_pa": {
+      "hits": 25,
+      "trials": 30,
+      "parent_va": 139674481656067,
+      "child_va": 139674481651971,
+      "parent_pa": 0,
+      "child_pa": 0
+    }
+  },
+  "step1_hits": [
+    {
+      "offset": 257,
+      "confirm_hits": 10,
+      "confirm_reps": 10,
+      "pa1": 0,
+      "pa2": 0,
+      "h1": 0,
+      "h2": 0,
+      "hash_match": -1
+    }
+  ],
+  "step1_summary": {
+    "inplace_hits": 10,
+    "inplace_reps": 10,
+    "collisions_found": 1,
+    "found_offset": 257,
+    "predicted_offset": null,
+    "exact_match": -1
+  },
+  "step2_bits": [],
+  "step2_summary": {
+    "status": "no_hugepages",
+    "bits_tested": 0,
+    "bits_matched": 0
+  },
+  "validate_summary": {
+    "status": "no_pagemap",
+    "pairs": 0,
+    "match_hits": 0,
+    "control_hits": 0
+  },
+  "passed": true
+}

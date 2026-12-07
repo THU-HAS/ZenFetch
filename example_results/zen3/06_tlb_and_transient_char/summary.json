@@ -1,0 +1,60 @@
+{
+  "experiment": "06_tlb_and_transient_char",
+  "core": 8,
+  "trials": 25,
+  "calibration": {
+    "core": 8,
+    "l1_hit": 65,
+    "dram_miss": 443,
+    "threshold": 191
+  },
+  "tlb_and_permissions": {
+    "Warm_DTLB_RW": {
+      "hits": 25,
+      "trials": 25,
+      "median_cycles": 68
+    },
+    "Cold_DTLB_RW": {
+      "hits": 25,
+      "trials": 25,
+      "median_cycles": 68
+    },
+    "Prot_None_Target": {
+      "hits": 0,
+      "trials": 25,
+      "median_cycles": 525
+    }
+  },
+  "speculative_trigger": {
+    "Arch_Taken": {
+      "hits": 25,
+      "trials": 25,
+      "median_cycles": 70
+    },
+    "Spec_Mispred": {
+      "hits": 24,
+      "trials": 25,
+      "median_cycles": 70
+    },
+    "Spec_ProtNone_Bypass": {
+      "hits": 23,
+      "trials": 25,
+      "median_cycles": 69
+    },
+    "Spec_Fenced": {
+      "hits": 0,
+      "trials": 25,
+      "median_cycles": 433
+    }
+  },
+  "checks": {
+    "warm_dtlb_triggers": true,
+    "cold_dtlb_ptw_triggers": true,
+    "prot_none_dest_blocked": true,
+    "arch_taken_triggers": true,
+    "spec_mispred_triggers": true,
+    "spec_protnone_trigger_bypass": true,
+    "spec_lfence_blocked": true
+  },
+  "passed": true
+}

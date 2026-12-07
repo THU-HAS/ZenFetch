@@ -1,0 +1,90 @@
+{
+  "artifact": "ZenFetch (HPCA 2027)",
+  "architecture": "zen3",
+  "system": {
+    "hostname": "amd-epyc-7543-zen3",
+    "kernel": "5.19.0-rc6-sev-step",
+    "arch": "x86_64",
+    "cpu_model": "AMD EPYC 7543 32-Core Processor"
+  },
+  "core": 8,
+  "all_passed": true,
+  "experiments": [
+    {
+      "experiment": "01_prefetcher_trigger",
+      "description": "Exp 1: Trigger Threshold (TR=4) & Multi-Line Sweep",
+      "passed": true,
+      "summary_path": "01_prefetcher_trigger/summary.json",
+      "plots": [
+        "prefetcher_trigger.png",
+        "multiline_sweep.png"
+      ]
+    },
+    {
+      "experiment": "02_cache_smt_isolation",
+      "description": "Exp 2: Cache Residency & SMT Isolation",
+      "passed": true,
+      "summary_path": "02_cache_smt_isolation/summary.json",
+      "plots": [
+        "cache_residency.png"
+      ]
+    },
+    {
+      "experiment": "03_pa_indexing_hash",
+      "description": "Exp 3: VA-vs.-PA & 12-bit XOR IPA Hash Recovery",
+      "passed": true,
+      "summary_path": "03_pa_indexing_hash/summary.json",
+      "plots": [
+        "hash_recovery.png"
+      ]
+    },
+    {
+      "experiment": "04_table_org_replacement",
+      "description": "Exp 4: 32x3-Way LRU Table, C1 & C2 Checks",
+      "passed": true,
+      "summary_path": "04_table_org_replacement/summary.json",
+      "plots": [
+        "c2_invalidation.png",
+        "entry_lru.png"
+      ]
+    },
+    {
+      "experiment": "05_primitives_and_mitigation",
+      "description": "Exp 5: PageSweep, Cross-Process Invalidate+Probe & Sanitizer",
+      "passed": true,
+      "summary_path": "05_primitives_and_mitigation/summary.json",
+      "plots": [
+        "invalidate_probe.png",
+        "sanitizer_mitigation.png"
+      ]
+    },
+    {
+      "experiment": "06_tlb_and_transient_char",
+      "description": "Exp 6: DTLB Walk, Page Permissions, TLB Check Bypass & Speculative Trigger",
+      "passed": true,
+      "summary_path": "06_tlb_and_transient_char/summary.json",
+      "plots": [
+        "tlb_speculation.png"
+      ]
+    },
+    {
+      "experiment": "07_control_flow_and_trace_bench",
+      "description": "Exp 7: Proof-of-Concept Rejection-Loop & Trace Classification",
+      "passed": true,
+      "summary_path": "07_control_flow_and_trace_bench/summary.json",
+      "plots": [
+        "rejection_loop.png",
+        "trace_confusion.png"
+      ]
+    },
+    {
+      "experiment": "08_primitive_pocs",
+      "description": "Exp 8: Compiled .text if/else Branch Probe & cmov Mitigation",
+      "passed": true,
+      "summary_path": "08_primitive_pocs/summary.json",
+      "plots": [
+        "if_branch_poc.png"
+      ]
+    }
+  ]
+}
